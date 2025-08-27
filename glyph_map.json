@@ -1,0 +1,417 @@
+{
+  "symbol_0.svg": {
+    "name": "num_0",
+    "meaning": "{0}",
+    "monochrome": false
+  },
+  "symbol_1.svg": {
+    "name": "num_1",
+    "meaning": "{1}",
+    "monochrome": false
+  },
+  "symbol_2.svg": {
+    "name": "num_2",
+    "meaning": "{2}",
+    "monochrome": false
+  },
+  "symbol_3.svg": {
+    "name": "num_3",
+    "meaning": "{3}",
+    "monochrome": false
+  },
+  "symbol_4.svg": {
+    "name": "num_4",
+    "meaning": "{4}",
+    "monochrome": false
+  },
+  "symbol_5.svg": {
+    "name": "num_5",
+    "meaning": "{5}",
+    "monochrome": false
+  },
+  "symbol_6.svg": {
+    "name": "num_6",
+    "meaning": "{6}",
+    "monochrome": false
+  },
+  "symbol_7.svg": {
+    "name": "num_7",
+    "meaning": "{7}",
+    "monochrome": false
+  },
+  "symbol_8.svg": {
+    "name": "num_8",
+    "meaning": "{8}",
+    "monochrome": false
+  },
+  "symbol_9.svg": {
+    "name": "num_9",
+    "meaning": "{9}",
+    "monochrome": false
+  },
+  "symbol_10.svg": {
+    "name": "num_10",
+    "meaning": "{10}",
+    "monochrome": false
+  },
+  "symbol_11.svg": {
+    "name": "num_11",
+    "meaning": "{11}",
+    "monochrome": false
+  },
+  "symbol_12.svg": {
+    "name": "num_12",
+    "meaning": "{12}",
+    "monochrome": false
+  },
+  "symbol_13.svg": {
+    "name": "num_13",
+    "meaning": "{13}",
+    "monochrome": false
+  },
+  "symbol_14.svg": {
+    "name": "num_14",
+    "meaning": "{14}",
+    "monochrome": false
+  },
+  "symbol_15.svg": {
+    "name": "num_15",
+    "meaning": "{15}",
+    "monochrome": false
+  },
+  "symbol_16.svg": {
+    "name": "num_16",
+    "meaning": "{16}",
+    "monochrome": false
+  },
+  "symbol_17.svg": {
+    "name": "num_17",
+    "meaning": "{17}",
+    "monochrome": false
+  },
+  "symbol_18.svg": {
+    "name": "num_18",
+    "meaning": "{18}",
+    "monochrome": false
+  },
+  "symbol_19.svg": {
+    "name": "num_19",
+    "meaning": "{19}",
+    "monochrome": false
+  },
+  "symbol_20.svg": {
+    "name": "num_20",
+    "meaning": "{20}",
+    "monochrome": false
+  },
+  "symbol_100.svg": {
+    "name": "num_100",
+    "meaning": "{100}",
+    "monochrome": false
+  },
+  "symbol_1000000.svg": {
+    "name": "num_1000000",
+    "meaning": "{1000000}",
+    "monochrome": false
+  },
+  "symbol_half.svg": {
+    "name": "half",
+    "meaning": "{\u00bd}",
+    "monochrome": false
+  },
+  "symbol_X.svg": {
+    "name": "var_x",
+    "meaning": "{X}",
+    "monochrome": false
+  },
+  "symbol_Y.svg": {
+    "name": "var_y",
+    "meaning": "{Y}",
+    "monochrome": false
+  },
+  "symbol_Z.svg": {
+    "name": "var_z",
+    "meaning": "{Z}",
+    "monochrome": false
+  },
+  "symbol_W.svg": {
+    "name": "w",
+    "meaning": "{W}",
+    "monochrome": false
+  },
+  "symbol_U.svg": {
+    "name": "u",
+    "meaning": "{U}",
+    "monochrome": false
+  },
+  "symbol_B.svg": {
+    "name": "b",
+    "meaning": "{B}",
+    "monochrome": false
+  },
+  "symbol_R.svg": {
+    "name": "r",
+    "meaning": "{R}",
+    "monochrome": false
+  },
+  "symbol_G.svg": {
+    "name": "g",
+    "meaning": "{G}",
+    "monochrome": false
+  },
+  "symbol_WU.svg": {
+    "name": "w_u",
+    "meaning": "{W/U}",
+    "monochrome": false
+  },
+  "symbol_WB.svg": {
+    "name": "w_b",
+    "meaning": "{W/B}",
+    "monochrome": false
+  },
+  "symbol_UB.svg": {
+    "name": "u_b",
+    "meaning": "{U/B}",
+    "monochrome": false
+  },
+  "symbol_UR.svg": {
+    "name": "u_r",
+    "meaning": "{U/R}",
+    "monochrome": false
+  },
+  "symbol_BR.svg": {
+    "name": "b_r",
+    "meaning": "{B/R}",
+    "monochrome": false
+  },
+  "symbol_BG.svg": {
+    "name": "b_g",
+    "meaning": "{B/G}",
+    "monochrome": false
+  },
+  "symbol_RG.svg": {
+    "name": "r_g",
+    "meaning": "{R/G}",
+    "monochrome": false
+  },
+  "symbol_RW.svg": {
+    "name": "r_w",
+    "meaning": "{R/W}",
+    "monochrome": false
+  },
+  "symbol_GW.svg": {
+    "name": "g_w",
+    "meaning": "{G/W}",
+    "monochrome": false
+  },
+  "symbol_GU.svg": {
+    "name": "g_u",
+    "meaning": "{G/U}",
+    "monochrome": false
+  },
+  "symbol_2W.svg": {
+    "name": "two_w",
+    "meaning": "{2/W}",
+    "monochrome": false
+  },
+  "symbol_2U.svg": {
+    "name": "two_u",
+    "meaning": "{2/U}",
+    "monochrome": false
+  },
+  "symbol_2B.svg": {
+    "name": "two_b",
+    "meaning": "{2/B}",
+    "monochrome": false
+  },
+  "symbol_2R.svg": {
+    "name": "two_r",
+    "meaning": "{2/R}",
+    "monochrome": false
+  },
+  "symbol_2G.svg": {
+    "name": "two_g",
+    "meaning": "{2/G}",
+    "monochrome": false
+  },
+  "symbol_WP.svg": {
+    "name": "w_p",
+    "meaning": "{W/P}",
+    "monochrome": false
+  },
+  "symbol_UP.svg": {
+    "name": "u_p",
+    "meaning": "{U/P}",
+    "monochrome": false
+  },
+  "symbol_BP.svg": {
+    "name": "b_p",
+    "meaning": "{B/P}",
+    "monochrome": false
+  },
+  "symbol_RP.svg": {
+    "name": "r_p",
+    "meaning": "{R/P}",
+    "monochrome": false
+  },
+  "symbol_GP.svg": {
+    "name": "g_p",
+    "meaning": "{G/P}",
+    "monochrome": false
+  },
+  "symbol_WUP.svg": {
+    "name": "w_u_p",
+    "meaning": "{W/U/P}",
+    "monochrome": false
+  },
+  "symbol_UBP.svg": {
+    "name": "u_b_p",
+    "meaning": "{U/B/P}",
+    "monochrome": false
+  },
+  "symbol_BRP.svg": {
+    "name": "b_r_p",
+    "meaning": "{B/R/P}",
+    "monochrome": false
+  },
+  "symbol_RGP.svg": {
+    "name": "r_g_p",
+    "meaning": "{R/G/P}",
+    "monochrome": false
+  },
+  "symbol_GWP.svg": {
+    "name": "g_w_p",
+    "meaning": "{G/W/P}",
+    "monochrome": false
+  },
+  "symbol_URP.svg": {
+    "name": "u_r_p",
+    "meaning": "{U/R/P}",
+    "monochrome": false
+  },
+  "symbol_RWP.svg": {
+    "name": "r_w_p",
+    "meaning": "{R/W/P}",
+    "monochrome": false
+  },
+  "symbol_GUP.svg": {
+    "name": "g_u_p",
+    "meaning": "{G/U/P}",
+    "monochrome": false
+  },
+  "symbol_T.svg": {
+    "name": "tap",
+    "meaning": "{T}",
+    "monochrome": false
+  },
+  "symbol_T_1st.svg": {
+    "name": "tap_alt1",
+    "meaning": "{T}",
+    "monochrome": false
+  },
+  "symbol_T_2nd.svg": {
+    "name": "tap_alt2",
+    "meaning": "{T}",
+    "monochrome": false
+  },
+  "symbol_Q.svg": {
+    "name": "untap",
+    "meaning": "{Q}",
+    "monochrome": true
+  },
+  "symbol_S.svg": {
+    "name": "snow",
+    "meaning": "{S}",
+    "monochrome": false
+  },
+  "symbol_InvertedS.svg": {
+    "name": "snow_alt",
+    "meaning": "{S}",
+    "monochrome": false
+  },
+  "symbol_Infinity.svg": {
+    "name": "infinity",
+    "meaning": "{\u221e}",
+    "monochrome": true
+  },
+  "symbol_HW.svg": {
+    "name": "half_w",
+    "meaning": "{HW}",
+    "monochrome": false
+  },
+  "symbol_HR.svg": {
+    "name": "half_r",
+    "meaning": "{HR}",
+    "monochrome": false
+  },
+  "symbol_C.svg": {
+    "name": "c",
+    "meaning": "{C}",
+    "monochrome": false
+  },
+  "symbol_CW.svg": {
+    "name": "c_w",
+    "meaning": "{C/W}",
+    "monochrome": false
+  },
+  "symbol_CU.svg": {
+    "name": "c_u",
+    "meaning": "{C/U}",
+    "monochrome": false
+  },
+  "symbol_CB.svg": {
+    "name": "c_b",
+    "meaning": "{C/B}",
+    "monochrome": false
+  },
+  "symbol_CR.svg": {
+    "name": "c_r",
+    "meaning": "{C/R}",
+    "monochrome": false
+  },
+  "symbol_CG.svg": {
+    "name": "c_g",
+    "meaning": "{C/G}",
+    "monochrome": false
+  },
+  "symbol_CP.svg": {
+    "name": "h",
+    "meaning": "{H}",
+    "monochrome": false
+  },
+  "symbol_A.svg": {
+    "name": "acorn",
+    "meaning": "{A}",
+    "monochrome": true
+  },
+  "symbol_CHAOS.svg": {
+    "name": "chaos",
+    "meaning": "{CHAOS}",
+    "monochrome": true
+  },
+  "symbol_D.svg": {
+    "name": "land",
+    "meaning": "{D}",
+    "monochrome": true
+  },
+  "symbol_E.svg": {
+    "name": "energy",
+    "meaning": "{E}",
+    "monochrome": true
+  },
+  "symbol_L.svg": {
+    "name": "legend",
+    "meaning": "{L}",
+    "monochrome": true
+  },
+  "symbol_P.svg": {
+    "name": "paw",
+    "meaning": "{P}",
+    "monochrome": true
+  },
+  "symbol_TK.svg": {
+    "name": "ticket",
+    "meaning": "{TK}",
+    "monochrome": true
+  }
+}

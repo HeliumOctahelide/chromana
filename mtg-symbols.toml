@@ -1,0 +1,370 @@
+# nanoemoji 配置文件
+
+# Font metadata.
+family = "MTG Symbols"
+style = "Regular"
+version = "1.0.0"
+axis = {}
+
+# 指定输出格式为 COLRv0
+color_format = "glyf_colr_0"
+
+# # 指定 SVG 文件的源目录
+# source_dir = "cleaned"
+
+# -----------------------------------------------------------------------------
+# 字形映射 (Glyph Mapping)
+# -----------------------------------------------------------------------------
+# 我们将尽可能使用 mana-font 的现有码点以保证兼容性. [1]
+# 对于 mana-font 中不存在的符号, 我们将使用 Unicode 私用区 (PUA) 的码点, 从 U+F800 开始.
+# -----------------------------------------------------------------------------
+
+# -- 兼容 Mana-font 的符号 --
+[[glyph]]
+filename = "../cleaned/symbol_W.svg"
+codepoint = 0xE600  # ms-w in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_U.svg"
+codepoint = 0xE601  # ms-u in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_B.svg"
+codepoint = 0xE602  # ms-b in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_R.svg"
+codepoint = 0xE603  # ms-r in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_G.svg"
+codepoint = 0xE604  # ms-g in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_C.svg"
+codepoint = 0xE904  # ms-c in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_S.svg"
+codepoint = 0xE619  # ms-s in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_0.svg"
+codepoint = 0xE605  # ms-0 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_1.svg"
+codepoint = 0xE606  # ms-1 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_2.svg"
+codepoint = 0xE607  # ms-2 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_3.svg"
+codepoint = 0xE608  # ms-3 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_4.svg"
+codepoint = 0xE609  # ms-4 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_5.svg"
+codepoint = 0xE60A  # ms-5 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_6.svg"
+codepoint = 0xE60B  # ms-6 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_7.svg"
+codepoint = 0xE60C  # ms-7 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_8.svg"
+codepoint = 0xE60D  # ms-8 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_9.svg"
+codepoint = 0xE60E  # ms-9 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_10.svg"
+codepoint = 0xE60F  # ms-10 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_11.svg"
+codepoint = 0xE610  # ms-11 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_12.svg"
+codepoint = 0xE611  # ms-12 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_13.svg"
+codepoint = 0xE612  # ms-13 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_14.svg"
+codepoint = 0xE613  # ms-14 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_15.svg"
+codepoint = 0xE614  # ms-15 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_16.svg"
+codepoint = 0xE62A  # ms-16 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_17.svg"
+codepoint = 0xE62B  # ms-17 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_18.svg"
+codepoint = 0xE62C  # ms-18 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_19.svg"
+codepoint = 0xE62D  # ms-19 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_20.svg"
+codepoint = 0xE62E  # ms-20 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_100.svg"
+codepoint = 0xE900  # ms-100 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_1000000.svg"
+codepoint = 0xE901  # ms-1000000 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_X.svg"
+codepoint = 0xE615  # ms-x in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_Y.svg"
+codepoint = 0xE616  # ms-y in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_Z.svg"
+codepoint = 0xE617  # ms-z in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_T.svg"
+codepoint = 0xE61A  # ms-tap in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_Q.svg"
+codepoint = 0xE61B  # ms-untap in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_Infinity.svg"
+codepoint = 0xE903  # ms-infinity in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_A.svg"
+codepoint = 0xE929  # ms-acorn in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_CHAOS.svg"
+codepoint = 0xE61D  # ms-chaos in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_D.svg"
+codepoint = 0xe622  # ms-land in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_E.svg"
+codepoint = 0xE907  # ms-e in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_L.svg"
+codepoint = 0xEA2D  # ms-l in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_P.svg"
+codepoint = 0xEA32  # ms-paw in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_TK.svg"
+codepoint = 0xE9C4  # ms-ticket in mana-font
+
+# -----------------------------------------------------------------------------
+# 新增符号 (PUA Codepoints starting from U+F800)
+# -----------------------------------------------------------------------------
+
+# -- Hybrid Mana --
+[[glyph]]
+filename = "../cleaned/symbol_WU.svg"
+codepoint = 0xF800
+
+[[glyph]]
+filename = "../cleaned/symbol_WB.svg"
+codepoint = 0xF801
+
+[[glyph]]
+filename = "../cleaned/symbol_UB.svg"
+codepoint = 0xF802
+
+[[glyph]]
+filename = "../cleaned/symbol_UR.svg"
+codepoint = 0xF803
+
+[[glyph]]
+filename = "../cleaned/symbol_BR.svg"
+codepoint = 0xF804
+
+[[glyph]]
+filename = "../cleaned/symbol_BG.svg"
+codepoint = 0xF805
+
+[[glyph]]
+filename = "../cleaned/symbol_RG.svg"
+codepoint = 0xF806
+
+[[glyph]]
+filename = "../cleaned/symbol_RW.svg"
+codepoint = 0xF807
+
+[[glyph]]
+filename = "../cleaned/symbol_GW.svg"
+codepoint = 0xF808
+
+[[glyph]]
+filename = "../cleaned/symbol_GU.svg"
+codepoint = 0xF809
+
+# -- Monocolor Hybrid --
+[[glyph]]
+filename = "../cleaned/symbol_2W.svg"
+codepoint = 0xF810
+
+[[glyph]]
+filename = "../cleaned/symbol_2U.svg"
+codepoint = 0xF811
+
+[[glyph]]
+filename = "../cleaned/symbol_2B.svg"
+codepoint = 0xF812
+
+[[glyph]]
+filename = "../cleaned/symbol_2R.svg"
+codepoint = 0xF813
+
+[[glyph]]
+filename = "../cleaned/symbol_2G.svg"
+codepoint = 0xF814
+
+# -- Phyrexian Mana --
+[[glyph]]
+filename = "../cleaned/symbol_WP.svg"
+codepoint = 0xF820
+
+[[glyph]]
+filename = "../cleaned/symbol_UP.svg"
+codepoint = 0xF821
+
+[[glyph]]
+filename = "../cleaned/symbol_BP.svg"
+codepoint = 0xF822
+
+[[glyph]]
+filename = "../cleaned/symbol_RP.svg"
+codepoint = 0xF823
+
+[[glyph]]
+filename = "../cleaned/symbol_GP.svg"
+codepoint = 0xF824
+
+# -- Hybrid Phyrexian Mana --
+[[glyph]]
+filename = "../cleaned/symbol_WUP.svg"
+codepoint = 0xF830
+
+[[glyph]]
+filename = "../cleaned/symbol_UBP.svg"
+codepoint = 0xF831
+
+[[glyph]]
+filename = "../cleaned/symbol_BRP.svg"
+codepoint = 0xF832
+
+[[glyph]]
+filename = "../cleaned/symbol_RGP.svg"
+codepoint = 0xF833
+
+[[glyph]]
+filename = "../cleaned/symbol_GWP.svg"
+codepoint = 0xF834
+
+# The cheatsheet doesn't list these next three, so assigning them to PUA
+[[glyph]]
+filename = "../cleaned/symbol_URP.svg"
+codepoint = 0xF835
+
+[[glyph]]
+filename = "../cleaned/symbol_RWP.svg"
+codepoint = 0xF836
+
+[[glyph]]
+filename = "../cleaned/symbol_GUP.svg"
+codepoint = 0xF837
+
+
+# -- Colorless Hybrid Mana --
+[[glyph]]
+filename = "../cleaned/symbol_CW.svg"
+codepoint = 0xF840
+
+[[glyph]]
+filename = "../cleaned/symbol_CU.svg"
+codepoint = 0xF841
+
+[[glyph]]
+filename = "../cleaned/symbol_CB.svg"
+codepoint = 0xF842
+
+[[glyph]]
+filename = "../cleaned/symbol_CR.svg"
+codepoint = 0xF843
+
+[[glyph]]
+filename = "../cleaned/symbol_CG.svg"
+codepoint = 0xF844
+
+# -- Special Phyrexian --
+# Note: mana-font uses ms-h for {H} with codepoint 0xE618. I am following your file name CP.svg.
+# If you want to be compatible, you can rename CP.svg to H.svg and use 0xE618.
+# For now, assigning to PUA.
+[[glyph]]
+filename = "../cleaned/symbol_CP.svg"
+codepoint = 0xF850
+
+# -- Half Mana --
+[[glyph]]
+filename = "../cleaned/symbol_half.svg"
+codepoint = 0xE902  # ms-1-2 in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_HW.svg"
+codepoint = 0xF860
+
+[[glyph]]
+filename = "../cleaned/symbol_HR.svg"
+codepoint = 0xF861
+
+# -- Symbol Variants --
+[[glyph]]
+filename = "../cleaned/symbol_T_1st.svg"
+codepoint = 0xE61C  # ms-tap-3ed in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_T_2nd.svg"
+codepoint = 0xEA31  # ms-tap-4ed in mana-font
+
+[[glyph]]
+filename = "../cleaned/symbol_InvertedS.svg"
+codepoint = 0xF870
