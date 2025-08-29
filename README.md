@@ -46,9 +46,9 @@ Current version only includes basic mana symbols, not the extensive set like [ma
 
 ## 编译 Build
 
-首先用`picosvg`和`scour`清理 SVG 文件，生成`cleaned`目录：
+首先用`picosvg`和`scour`清理 SVG 文件，生成`cleaned_svgs`目录：
 
-First use `picosvg` and `scour` to clean the SVG files, generating the `cleaned` directory:
+First use `picosvg` and `scour` to clean the SVG files, generating the `cleaned_svgs` directory:
 
 ```bash
 for f in raw_svgs/*.svg; do
@@ -58,36 +58,24 @@ done
 
 ```bash
 for f in raw_svgs/*.svg; do
-  scour -i "$f" -o "cleaned/${f##*/}"
+  scour -i "$f" -o "cleaned_svgs/${f##*/}"
 done
 ```
 
-然后执行`prep_sources.py`，生成已改名的 SVG 文件。
+然后运行`build_from_yaml.py`：
 
-Next, run `prep_sources.py` to generate renamed SVG files.
-
-然后执行以下`nanoemoji`命令生成字体：
-
-Then run the following `nanoemoji` command to generate the font:
+Then run `build_from_yaml.py`:
 
 ```bash
-nanoemoji --color_format glyf_colr_0 build/src_renamed/*.svg --family "Chromana" --output_file build/Chromana-Regular.ttf
+python build_from_yaml.py chromana.yaml
 ```
 
-然后执行`add_features_v2.py`，将连字编译为字体特性，生成带有连字的`Chromana.ttf`。
+这样就完成了。`ttf`和`woff2`文件会出现在根目录下。
 
-Then run `add_features_v2.py` to compile ligatures into font features, generating `Chromana.ttf` with ligatures.
-
-最后执行`convert_woff2.py`，将 TTF 转换为 WOFF2。
-
-Finally, run `convert_woff2.py` to convert TTF to WOFF2.
-
-可以直接在`test.html`中测试字体效果。
-
-You can test the font directly in `test.html`.
+That's it. The `ttf` and `woff2` files will appear in the root directory.
 
 ## 加字 Adding Glyphs
 
-加字需要编辑三个文件：`glyph_map.json`、`features.fea`、`mtg-symbols.toml`。可以参考已有的符号进行添加。
+加字需要编辑配置文件：`chromana.yaml`。可以参考已有的条目来添加新的符号。
 
-To add glyphs, you need to edit three files: `glyph_map.json`, `features.fea`, and `mtg-symbols.toml`. You can refer to existing symbols for guidance.
+To add glyphs, edit the configuration file `chromana.yaml`. You can refer to existing entries to add new symbols.

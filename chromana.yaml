@@ -1,0 +1,478 @@
+# chromana.yaml
+font:
+  family: "Chromana"
+  style: "Regular"
+  version: "1.0.0"
+  color_format: "glyf_colr_0" # nanoemoji 的 color_format
+  mana_font_compat: true # 与 mana-font 的码点尽量兼容
+
+paths:
+  source_svg_dir: "cleaned_svgs" # 原始清洗后的 SVG
+  renamed_output_dir: "build/src_renamed" # prep/重命名输出
+  build_dir: "build"
+  out_ttf_basename: "Chromana-Regular.ttf" # nanoemoji 生成（含 COLR/CPAL）
+  final_ttf: "Chromana.ttf" # 注入 GSUB/特性后的最终 TTF
+  final_woff2: "Chromana.woff2" # 转 WOFF2
+
+# 生成 fea 时的选项（可由脚本消费）
+features:
+  liga_from_meaning: true # 依据 glyph.meaning 自动生成 liga 规则
+  ss01:
+    # Stylistic Set 1
+    "{T}": "tap_alt1" # {T} → 第一种 T
+    "{S}": "snow_alt" # {S} 走变体
+  ss02:
+    # Stylistic Set 2
+    "{T}": "tap_alt2" # {T} → 第二种 T
+  # 需要作为“输入字形”的字符（脚本可据此确保存在空 glyph 映射）
+  input_chars: [ "{", "}", "/", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "G", "H", "K", "L", "P", "Q", "R", "S", "T", "U", "W", "X", "Y", "Z", "½", "∞" ]
+
+glyphs:
+# --- Five Colors & basics (mana-font 兼容) ---
+- file: "symbol_W.svg"
+  name: "w"
+  meaning: "{W}"
+  monochrome: false
+  codepoint: "0xE600"
+- file: "symbol_U.svg"
+  name: "u"
+  meaning: "{U}"
+  monochrome: false
+  codepoint: "0xE601"
+- file: "symbol_B.svg"
+  name: "b"
+  meaning: "{B}"
+  monochrome: false
+  codepoint: "0xE602"
+- file: "symbol_R.svg"
+  name: "r"
+  meaning: "{R}"
+  monochrome: false
+  codepoint: "0xE603"
+- file: "symbol_G.svg"
+  name: "g"
+  meaning: "{G}"
+  monochrome: false
+  codepoint: "0xE604"
+- file: "symbol_C.svg"
+  name: "c"
+  meaning: "{C}"
+  monochrome: false
+  codepoint: "0xE904"
+- file: "symbol_S.svg"
+  name: "snow"
+  meaning: "{S}"
+  monochrome: false
+  codepoint: "0xE619"
+- file: "symbol_InvertedS.svg"
+  name: "snow_alt"
+  variant: true
+  monochrome: false
+  codepoint: "0xF870"
+
+# --- Numbers (0–20, 100, 1000000) ---
+- file: "symbol_0.svg"
+  name: "num_0"
+  meaning: "{0}"
+  monochrome: false
+  codepoint: "0xE605"
+- file: "symbol_1.svg"
+  name: "num_1"
+  meaning: "{1}"
+  monochrome: false
+  codepoint: "0xE606"
+- file: "symbol_2.svg"
+  name: "num_2"
+  meaning: "{2}"
+  monochrome: false
+  codepoint: "0xE607"
+- file: "symbol_3.svg"
+  name: "num_3"
+  meaning: "{3}"
+  monochrome: false
+  codepoint: "0xE608"
+- file: "symbol_4.svg"
+  name: "num_4"
+  meaning: "{4}"
+  monochrome: false
+  codepoint: "0xE609"
+- file: "symbol_5.svg"
+  name: "num_5"
+  meaning: "{5}"
+  monochrome: false
+  codepoint: "0xE60A"
+- file: "symbol_6.svg"
+  name: "num_6"
+  meaning: "{6}"
+  monochrome: false
+  codepoint: "0xE60B"
+- file: "symbol_7.svg"
+  name: "num_7"
+  meaning: "{7}"
+  monochrome: false
+  codepoint: "0xE60C"
+- file: "symbol_8.svg"
+  name: "num_8"
+  meaning: "{8}"
+  monochrome: false
+  codepoint: "0xE60D"
+- file: "symbol_9.svg"
+  name: "num_9"
+  meaning: "{9}"
+  monochrome: false
+  codepoint: "0xE60E"
+- file: "symbol_10.svg"
+  name: "num_10"
+  meaning: "{10}"
+  monochrome: false
+  codepoint: "0xE60F"
+- file: "symbol_11.svg"
+  name: "num_11"
+  meaning: "{11}"
+  monochrome: false
+  codepoint: "0xE610"
+- file: "symbol_12.svg"
+  name: "num_12"
+  meaning: "{12}"
+  monochrome: false
+  codepoint: "0xE611"
+- file: "symbol_13.svg"
+  name: "num_13"
+  meaning: "{13}"
+  monochrome: false
+  codepoint: "0xE612"
+- file: "symbol_14.svg"
+  name: "num_14"
+  meaning: "{14}"
+  monochrome: false
+  codepoint: "0xE613"
+- file: "symbol_15.svg"
+  name: "num_15"
+  meaning: "{15}"
+  monochrome: false
+  codepoint: "0xE614"
+- file: "symbol_16.svg"
+  name: "num_16"
+  meaning: "{16}"
+  monochrome: false
+  codepoint: "0xE62A"
+- file: "symbol_17.svg"
+  name: "num_17"
+  meaning: "{17}"
+  monochrome: false
+  codepoint: "0xE62B"
+- file: "symbol_18.svg"
+  name: "num_18"
+  meaning: "{18}"
+  monochrome: false
+  codepoint: "0xE62C"
+- file: "symbol_19.svg"
+  name: "num_19"
+  meaning: "{19}"
+  monochrome: false
+  codepoint: "0xE62D"
+- file: "symbol_20.svg"
+  name: "num_20"
+  meaning: "{20}"
+  monochrome: false
+  codepoint: "0xE62E"
+- file: "symbol_100.svg"
+  name: "num_100"
+  meaning: "{100}"
+  monochrome: false
+  codepoint: "0xE900"
+- file: "symbol_1000000.svg"
+  name: "num_1000000"
+  meaning: "{1000000}"
+  monochrome: false
+  codepoint: "0xE901"
+
+# --- Variables / Specials ---
+- file: "symbol_X.svg"
+  name: "var_x"
+  meaning: "{X}"
+  monochrome: false
+  codepoint: "0xE615"
+- file: "symbol_Y.svg"
+  name: "var_y"
+  meaning: "{Y}"
+  monochrome: false
+  codepoint: "0xE616"
+- file: "symbol_Z.svg"
+  name: "var_z"
+  meaning: "{Z}"
+  monochrome: false
+  codepoint: "0xE617"
+- file: "symbol_Infinity.svg"
+  name: "infinity"
+  meaning: "{∞}"
+  monochrome: false
+  codepoint: "0xE903"
+- file: "symbol_half.svg"
+  name: "half"
+  meaning: "{½}"
+  monochrome: false
+  codepoint: "0xE902"
+
+# --- Tap / Untap / Snow variants ---
+- file: "symbol_T.svg"
+  name: "tap"
+  meaning: "{T}"
+  monochrome: false
+  codepoint: "0xE61A"
+- file: "symbol_T_1st.svg"
+  name: "tap_alt1"
+  variant: true
+  monochrome: false
+  codepoint: "0xE61C"
+- file: "symbol_T_2nd.svg"
+  name: "tap_alt2"
+  variant: true
+  monochrome: false
+  codepoint: "0xEA31"
+- file: "symbol_Q.svg"
+  name: "untap"
+  meaning: "{Q}"
+  monochrome: true
+  codepoint: "0xE61B"
+
+# --- Half mana (Un) ---
+- file: "symbol_HW.svg"
+  name: "half_w"
+  meaning: "{HW}"
+  monochrome: false
+  codepoint: "0xF860"
+- file: "symbol_HR.svg"
+  name: "half_r"
+  meaning: "{HR}"
+  monochrome: false
+  codepoint: "0xF861"
+
+# --- Colorless hybrid {C/·} ---
+- file: "symbol_CW.svg"
+  name: "c_w"
+  meaning: "{C/W}"
+  monochrome: false
+  codepoint: "0xF840"
+- file: "symbol_CU.svg"
+  name: "c_u"
+  meaning: "{C/U}"
+  monochrome: false
+  codepoint: "0xF841"
+- file: "symbol_CB.svg"
+  name: "c_b"
+  meaning: "{C/B}"
+  monochrome: false
+  codepoint: "0xF842"
+- file: "symbol_CR.svg"
+  name: "c_r"
+  meaning: "{C/R}"
+  monochrome: false
+  codepoint: "0xF843"
+- file: "symbol_CG.svg"
+  name: "c_g"
+  meaning: "{C/G}"
+  monochrome: false
+  codepoint: "0xF844"
+
+# --- Two-brid {2/·} ---
+- file: "symbol_2W.svg"
+  name: "two_w"
+  meaning: "{2/W}"
+  monochrome: false
+  codepoint: "0xF810"
+- file: "symbol_2U.svg"
+  name: "two_u"
+  meaning: "{2/U}"
+  monochrome: false
+  codepoint: "0xF811"
+- file: "symbol_2B.svg"
+  name: "two_b"
+  meaning: "{2/B}"
+  monochrome: false
+  codepoint: "0xF812"
+- file: "symbol_2R.svg"
+  name: "two_r"
+  meaning: "{2/R}"
+  monochrome: false
+  codepoint: "0xF813"
+- file: "symbol_2G.svg"
+  name: "two_g"
+  meaning: "{2/G}"
+  monochrome: false
+  codepoint: "0xF814"
+
+# --- Hybrid {·/·} ---
+- file: "symbol_WU.svg"
+  name: "w_u"
+  meaning: "{W/U}"
+  monochrome: false
+  codepoint: "0xF800"
+- file: "symbol_WB.svg"
+  name: "w_b"
+  meaning: "{W/B}"
+  monochrome: false
+  codepoint: "0xF801"
+- file: "symbol_UB.svg"
+  name: "u_b"
+  meaning: "{U/B}"
+  monochrome: false
+  codepoint: "0xF802"
+- file: "symbol_UR.svg"
+  name: "u_r"
+  meaning: "{U/R}"
+  monochrome: false
+  codepoint: "0xF803"
+- file: "symbol_BR.svg"
+  name: "b_r"
+  meaning: "{B/R}"
+  monochrome: false
+  codepoint: "0xF804"
+- file: "symbol_BG.svg"
+  name: "b_g"
+  meaning: "{B/G}"
+  monochrome: false
+  codepoint: "0xF805"
+- file: "symbol_RG.svg"
+  name: "r_g"
+  meaning: "{R/G}"
+  monochrome: false
+  codepoint: "0xF806"
+- file: "symbol_RW.svg"
+  name: "r_w"
+  meaning: "{R/W}"
+  monochrome: false
+  codepoint: "0xF807"
+- file: "symbol_GW.svg"
+  name: "g_w"
+  meaning: "{G/W}"
+  monochrome: false
+  codepoint: "0xF808"
+- file: "symbol_GU.svg"
+  name: "g_u"
+  meaning: "{G/U}"
+  monochrome: false
+  codepoint: "0xF809"
+
+# --- Phyrexian {·/P} ---
+- file: "symbol_WP.svg"
+  name: "w_p"
+  meaning: "{W/P}"
+  monochrome: false
+  codepoint: "0xF820"
+- file: "symbol_UP.svg"
+  name: "u_p"
+  meaning: "{U/P}"
+  monochrome: false
+  codepoint: "0xF821"
+- file: "symbol_BP.svg"
+  name: "b_p"
+  meaning: "{B/P}"
+  monochrome: false
+  codepoint: "0xF822"
+- file: "symbol_RP.svg"
+  name: "r_p"
+  meaning: "{R/P}"
+  monochrome: false
+  codepoint: "0xF823"
+- file: "symbol_GP.svg"
+  name: "g_p"
+  meaning: "{G/P}"
+  monochrome: false
+  codepoint: "0xF824"
+
+# --- Hybrid + Phyrexian {·/·/P} ---
+- file: "symbol_WUP.svg"
+  name: "w_u_p"
+  meaning: "{W/U/P}"
+  monochrome: false
+  codepoint: "0xF830"
+- file: "symbol_UBP.svg"
+  name: "u_b_p"
+  meaning: "{U/B/P}"
+  monochrome: false
+  codepoint: "0xF831"
+- file: "symbol_BRP.svg"
+  name: "b_r_p"
+  meaning: "{B/R/P}"
+  monochrome: false
+  codepoint: "0xF832"
+- file: "symbol_RGP.svg"
+  name: "r_g_p"
+  meaning: "{R/G/P}"
+  monochrome: false
+  codepoint: "0xF833"
+- file: "symbol_GWP.svg"
+  name: "g_w_p"
+  meaning: "{G/W/P}"
+  monochrome: false
+  codepoint: "0xF834"
+- file: "symbol_URP.svg"
+  name: "u_r_p"
+  meaning: "{U/R/P}"
+  monochrome: false
+  codepoint: "0xF835"
+- file: "symbol_RWP.svg"
+  name: "r_w_p"
+  meaning: "{R/W/P}"
+  monochrome: false
+  codepoint: "0xF836"
+- file: "symbol_GUP.svg"
+  name: "g_u_p"
+  meaning: "{G/U/P}"
+  monochrome: false
+  codepoint: "0xF837"
+- file: "symbol_WBP.svg"
+  name: "w_b_p"
+  meaning: "{W/B/P}"
+  monochrome: false
+  codepoint: "0xF838"
+- file: "symbol_BGP.svg"
+  name: "b_g_p"
+  meaning: "{B/G/P}"
+  monochrome: false
+  codepoint: "0xF839"
+
+# --- New colorless non-Phyrexian {H}（你文件名 CP.svg） ---
+- file: "symbol_CP.svg"
+  name: "h"
+  meaning: "{H}"
+  monochrome: false
+  codepoint: "0xF850"
+
+# --- Single-letter extras (单色 / 单字母触发) ---
+- file: "symbol_A.svg"
+  name: "acorn"
+  meaning: "{A}"
+  monochrome: true
+  codepoint: "0xE929"
+- file: "symbol_CHAOS.svg"
+  name: "chaos"
+  meaning: "{CHAOS}"
+  monochrome: true
+  codepoint: "0xE61D"
+- file: "symbol_D.svg"
+  name: "land"
+  meaning: "{D}"
+  monochrome: true
+  codepoint: "0xE622"
+- file: "symbol_E.svg"
+  name: "energy"
+  meaning: "{E}"
+  monochrome: true
+  codepoint: "0xE907"
+- file: "symbol_L.svg"
+  name: "legend"
+  meaning: "{L}"
+  monochrome: true
+  codepoint: "0xEA2D"
+- file: "symbol_P.svg"
+  name: "paw"
+  meaning: "{P}"
+  monochrome: true
+  codepoint: "0xEA32"
+- file: "symbol_TK.svg"
+  name: "ticket"
+  meaning: "{TK}"
+  monochrome: true
+  codepoint: "0xE9C4"
