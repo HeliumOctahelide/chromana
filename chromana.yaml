@@ -2,7 +2,7 @@
 font:
   family: "Chromana"
   style: "Regular"
-  version: "1.0.0"
+  version: "1.1.0"
   color_format: "glyf_colr_0" # nanoemoji 的 color_format
   mana_font_compat: true # 与 mana-font 的码点尽量兼容
 
@@ -25,7 +25,7 @@ features:
     # Stylistic Set 2
     "{T}": "tap_alt2" # {T} → 第二种 T
   # 需要作为“输入字形”的字符（脚本可据此确保存在空 glyph 映射）
-  input_chars: [ "{", "}", "/", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "G", "H", "K", "L", "P", "Q", "R", "S", "T", "U", "W", "X", "Y", "Z", "½", "∞" ]
+  input_chars: [ "{", "}", "/", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", "½", "∞" ]
 
 glyphs:
 # --- Five Colors & basics (mana-font 兼容) ---
@@ -455,7 +455,7 @@ glyphs:
   name: "land"
   meaning: "{D}"
   monochrome: true
-  codepoint: "0xE622"
+  codepoint: "0xEA2E"
 - file: "symbol_E.svg"
   name: "energy"
   meaning: "{E}"
@@ -476,3 +476,50 @@ glyphs:
   meaning: "{TK}"
   monochrome: true
   codepoint: "0xE9C4"
+
+# --- Card type symbols (单色) ---
+- file: "symbol_artifact.svg"
+  name: "symbol_artifact"
+  meaning: "{ARTIFACT}"
+  monochrome: true
+  codepoint: "0xE61E"
+- file: "symbol_battle.svg"
+  name: "symbol_battle"
+  meaning: "{BATTLE}"
+  monochrome: true
+  codepoint: "0xE9D1"
+- file: "symbol_creature.svg"
+  name: "symbol_creature"
+  meaning: "{CREATURE}"
+  monochrome: true
+  codepoint: "0xE61F"
+- file: "symbol_enchantment.svg"
+  name: "symbol_enchantment"
+  meaning: "{ENCHANTMENT}"
+  monochrome: true
+  codepoint: "0xE620"
+- file: "symbol_instant.svg"
+  name: "symbol_instant"
+  meaning: "{INSTANT}"
+  monochrome: true
+  codepoint: "0xE621"
+- file: "symbol_land.svg"
+  name: "symbol_land"
+  meaning: "{LAND}"
+  monochrome: true
+  codepoint: "0xE622"
+- file: "symbol_multiple.svg"
+  name: "symbol_multiple"
+  meaning: "{MULTIPLE}"
+  monochrome: true
+  codepoint: "0xE925"
+- file: "symbol_sorcery.svg"
+  name: "symbol_sorcery"
+  meaning: "{SORCERY}"
+  monochrome: true
+  codepoint: "0xE624"
+- file: "symbol_planeswalker.svg"
+  name: "symbol_planeswalker"
+  meaning: "{PLANESWALKER}"
+  monochrome: true
+  codepoint: "0xE623"

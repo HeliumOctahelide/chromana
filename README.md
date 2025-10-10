@@ -6,13 +6,13 @@
 
 图标来自[MTG Wiki](https://mtg.wiki)。
 
-当前版本只包含了最基本的法术力图标，并没有像[mana](https://mana.andrewgioia.com/)那样包含大量的扩展符号。也许以后会这么做？
+当前版本只包含了法术力图标和牌张类别图标，并没有像[mana](https://mana.andrewgioia.com/)那样包含大量的扩展符号。也许以后会这么做？
 
 A font for Magic: The Gathering mana symbols, using ligatures and COLRv0.
 
 Icons are from [MTG Wiki](https://mtg.wiki).
 
-Current version only includes basic mana symbols, not the extensive set like [mana](https://mana.andrewgioia.com/). Maybe in the future?
+Current version only includes mana symbols and card type symbols, not the extensive set like [mana](https://mana.andrewgioia.com/). Maybe in the future?
 
 ## 使用 Usage
 
@@ -76,6 +76,6 @@ That's it. The `ttf` and `woff2` files will appear in the root directory.
 
 ## 加字 Adding Glyphs
 
-加字需要编辑配置文件：`chromana.yaml`。可以参考已有的条目来添加新的符号。
+加字需要编辑配置文件：`chromana.yaml`。可以参考已有的条目来添加新的符号，SVG文件的文件名须保持`symbol_*.svg`的格式。
 
-To add glyphs, edit the configuration file `chromana.yaml`. You can refer to existing entries to add new symbols.
+To add glyphs, edit the configuration file `chromana.yaml`. You can refer to existing entries to add new symbols. The SVG file names must follow the `symbol_*.svg` format.
